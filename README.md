@@ -119,6 +119,3 @@ Three-page AI/BI dashboard built on the Gold tables.
 4. Run the pipeline and check the tables
 5. Create a Workflow that runs the pipeline and then the dashboard refresh
 
-## Author
-
-Barma Rajyalaxmi
