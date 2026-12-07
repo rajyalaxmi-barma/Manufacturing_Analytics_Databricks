@@ -62,7 +62,7 @@ The pipeline code is split into six files in [pipeline/](pipeline/):
 The Lakeflow pipeline builds all Bronze, Silver and Gold tables. A Databricks Workflow runs the pipeline and then refreshes the dashboard.
 
 ![Pipeline Graph](screenshots/pipeline%20graph.png)
-![Workflow Run](screenshots/manufacturing%20analytics%20workflowrun.png)
+![Workflow Run](screenshots/manufacturing%20analytics%20workflow.png)
 
 Workflow: `Manufacturing_ETL_pipeline` → `Manufacturing_Dashboard`
 
