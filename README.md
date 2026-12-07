@@ -61,8 +61,8 @@ The pipeline code is split into six files in [pipeline/](pipeline/):
 
 The Lakeflow pipeline builds all Bronze, Silver and Gold tables. A Databricks Workflow runs the pipeline and then refreshes the dashboard.
 
-![Pipeline Graph](screenshots/pipeline_graph.png)
-![Workflow Run](screenshots/workflow_run.png)
+![Pipeline Graph](screenshots/pipeline%20graph.png)
+![Workflow Run](screenshots/manufacturing%20analytics%20workflowrun.png)
 
 Workflow: `Manufacturing_ETL_pipeline` → `Manufacturing_Dashboard`
 
@@ -71,13 +71,13 @@ Workflow: `Manufacturing_ETL_pipeline` → `Manufacturing_Dashboard`
 Three-page AI/BI dashboard built on the Gold tables.
 
 **Page 1: Production Overview**
-![Production Overview](screenshots/page1_production_overview.png)
+![Production Overview](screenshots/production%20overview.png)
 
 **Page 2: Machine Performance**
-![Machine Performance](screenshots/page2_machine_performance.png)
+![Machine Performance](screenshots/machine%20performance.png)
 
 **Page 3: Quality & Downtime**
-![Quality & Downtime](screenshots/page3_quality_downtime.png)
+![Quality & Downtime](screenshots/quality%20&%20downtime%20analysis.png)
 
 ## Key Results
 
